@@ -60,8 +60,8 @@ The project provides a complete online shopping experience, including product ma
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd YOUR_PROJECT_DIRECTORY
+git clone https://github.com/persian-repo/GP1.git
+cd GP1
 ```
 
 Install PHP dependencies:
